@@ -1,0 +1,6 @@
+{
+  "name": "TalentSprint AI",
+  "description": "Autonomous AI Career & Internship Acceleration Engine with RAG Vector Internship Matching, ATS Resume Parser, Skill Gap Diagnostics, Personalized Cover Letter Generator, Mock Interview Prep, Application Tracker, and RAG Product Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dark Theme Surface Overrides (triggered via html.dark toggle) */
+html.dark body {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+html.dark .theme-shell {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+html.dark .theme-shell header {
+  background-color: rgba(15, 23, 42, 0.94);
+  border-color: #1e293b;
+}
+
+html.dark .theme-shell .bg-white:not(.print-only-cv) {
+  background-color: #0f172a;
+}
+
+html.dark .theme-shell .bg-slate-50:not(.print-only-cv *),
+html.dark .theme-shell .bg-slate-100:not(.print-only-cv *),
+html.dark .theme-shell .bg-\[\#F8FAFC\] {
+  background-color: #1e293b;
+}
+
+html.dark .theme-shell .border-slate-200:not(.print-only-cv *),
+html.dark .theme-shell .border-slate-300:not(.print-only-cv *),
+html.dark .theme-shell .border-slate-100:not(.print-only-cv *) {
+  border-color: #334155;
+}
+
+html.dark .theme-shell .text-slate-900:not(.print-only-cv *),
+html.dark .theme-shell .text-slate-800:not(.print-only-cv *) {
+  color: #f1f5f9;
+}
+
+html.dark .theme-shell .text-slate-700:not(.print-only-cv *),
+html.dark .theme-shell .text-slate-600:not(.print-only-cv *) {
+  color: #cbd5e1;
+}
+
+html.dark .theme-shell .text-slate-500:not(.print-only-cv *) {
+  color: #94a3b8;
+}
+
+html.dark .theme-shell input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+html.dark .theme-shell select,
+html.dark .theme-shell textarea {
+  background-color: #020617;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only-cv {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
